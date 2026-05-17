@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masjid Baituttabi'in - Kota Banjar, Jawa Barat</title>
+  <meta name="description" content="Landing page resmi Masjid Baituttabi'in Kota Banjar, Jawa Barat. Informasi jadwal sholat, sejarah masjid, kegiatan, kontak, dan lokasi." />
+  <meta name="keywords" content="Masjid Baituttabi'in, Masjid Kota Banjar, Jadwal Sholat Banjar, Masjid Jawa Barat" />
+  <meta name="author" content="Masjid Baituttabi'in" />
+  <meta property="og:title" content="Masjid Baituttabi'in" />
+  <meta property="og:description" content="Pusat ibadah, dakwah, dan kebersamaan umat di Kota Banjar, Jawa Barat." />
+  <meta property="og:image" content="images/masjid.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/x-icon" href="images/mosque.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(2, 44, 34, 0.12)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --primary-green: #064e3b;
+      --dark-green: #022c22;
+      --soft-green: #ecfdf5;
+      --gold: #d4af37;
+      --soft-gold: #f3e8b2;
+      --cream: #f8f5ee;
+      --dark-text: #1f2937;
+      --muted-text: #6b7280;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, sans-serif;
+      color: var(--dark-text);
+      background: radial-gradient(circle at 0% 0%, rgba(236, 253, 245, 0.9), transparent 40%),
+        radial-gradient(circle at 100% 20%, rgba(243, 232, 178, 0.35), transparent 35%),
+        var(--cream);
+      overflow-x: hidden;
+    }
+
+    .islamic-pattern {
+      background-image:
+        radial-gradient(circle at 1px 1px, rgba(6, 78, 59, 0.08) 1px, transparent 0),
+        linear-gradient(45deg, rgba(212, 175, 55, 0.07) 25%, transparent 25%, transparent 75%, rgba(212, 175, 55, 0.07) 75%, rgba(212, 175, 55, 0.07));
+      background-size: 26px 26px, 32px 32px;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 88px;
+      height: 3px;
+      margin: 14px auto 0;
+      background: linear-gradient(90deg, var(--gold), var(--primary-green));
+      border-radius: 999px;
+    }
+
+    .nav-solid {
+      background: rgba(2, 44, 34, 0.94);
+      box-shadow: 0 6px 24px rgba(2, 44, 34, 0.25);
+      backdrop-filter: blur(8px);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav id="navbar" class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-20 items-center justify-between">
+          <a href="#beranda" class="group">
+            <p class="font-heading text-lg font-bold tracking-wide text-white transition-colors duration-300 group-[.nav-solid]:text-white">Masjid Baituttabi'in</p>
+            <p class="text-xs text-emerald-100/95">Kota Banjar, Jawa Barat</p>
+          </a>
+
+          <ul class="hidden items-center gap-6 text-sm font-medium text-white md:flex">
+            <li><a href="#beranda" class="transition hover:text-[var(--soft-gold)]">Beranda</a></li>
+            <li><a href="#jadwal" class="transition hover:text-[var(--soft-gold)]">Jadwal Sholat</a></li>
+            <li><a href="#sejarah" class="transition hover:text-[var(--soft-gold)]">Sejarah</a></li>
+            <li><a href="#pendiri" class="transition hover:text-[var(--soft-gold)]">Pendiri</a></li>
+            <li><a href="#kegiatan" class="transition hover:text-[var(--soft-gold)]">Kegiatan</a></li>
+            <li><a href="#kontak" class="transition hover:text-[var(--soft-gold)]">Kontak</a></li>
+          </ul>
+
+          <div class="hidden md:block">
+            <a href="https://wa.me/6280000000000" target="_blank" rel="noopener noreferrer" class="rounded-full border border-[var(--gold)] bg-[var(--gold)] px-5 py-2.5 text-sm font-semibold text-[var(--dark-green)] transition hover:scale-105 hover:bg-[var(--soft-gold)]">Hubungi Kami</a>
+          </div>
+
+          <button id="menuButton" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/30 text-white md:hidden" aria-label="Buka menu navigasi" aria-controls="mobileMenu" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="hidden border-t border-emerald-700/50 bg-[var(--dark-green)] md:hidden">
+        <div class="space-y-1 px-4 pb-5 pt-3 text-sm text-white">
+          <a href="#beranda" class="mobile-link block rounded px-3 py-2 hover:bg-emerald-900/70">Beranda</a>
+          <a href="#jadwal" class="mobile-link block rounded px-3 py-2 hover:bg-emerald-900/70">Jadwal Sholat</a>
+          <a href="#sejarah" class="mobile-link block rounded px-3 py-2 hover:bg-emerald-900/70">Sejarah</a>
+          <a href="#pendiri" class="mobile-link block rounded px-3 py-2 hover:bg-emerald-900/70">Pendiri</a>
+          <a href="#kegiatan" class="mobile-link block rounded px-3 py-2 hover:bg-emerald-900/70">Kegiatan</a>
+          <a href="#kontak" class="mobile-link block rounded px-3 py-2 hover:bg-emerald-900/70">Kontak</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="relative flex min-h-screen items-center justify-center overflow-hidden">
+      <img src="images/masjid.webp" alt="Bangunan Masjid Baituttabi'in" class="absolute inset-0 h-full w-full object-cover" fetchpriority="high" />
+      <div class="absolute inset-0 bg-black/65"></div>
+      <div class="absolute inset-0 islamic-pattern opacity-25"></div>
+
+      <div class="relative z-10 mx-auto grid max-w-6xl gap-10 px-4 pb-24 pt-36 sm:px-6 lg:grid-cols-[1.1fr,0.9fr] lg:px-8">
+        <div class="text-center lg:text-left">
+          <p class="mb-5 inline-flex items-center rounded-full border border-[var(--soft-gold)]/50 bg-emerald-900/55 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-[var(--soft-gold)]">Pusat Ibadah Umat</p>
+          <h1 class="font-heading text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-6xl">
+            Masjid <span class="text-[var(--soft-gold)]">Baituttabi'in</span>
+          </h1>
+          <p class="mt-4 text-lg text-emerald-100 sm:text-xl">Pusat Ibadah, Dakwah, dan Kebersamaan Umat</p>
+          <p class="mx-auto mt-5 max-w-2xl text-sm leading-7 text-emerald-50/95 lg:mx-0 sm:text-base">
+            Masjid Baituttabi'in hadir sebagai tempat ibadah, pembinaan umat, dan pusat kegiatan keislaman masyarakat dengan semangat ukhuwah Islamiyah.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
+            <a href="#jadwal" class="rounded-full bg-[var(--gold)] px-6 py-3 text-center text-sm font-semibold text-[var(--dark-green)] transition hover:scale-[1.03] hover:bg-[var(--soft-gold)]">Lihat Jadwal Sholat</a>
+            <a href="https://wa.me/6280000000000" target="_blank" rel="noopener noreferrer" class="rounded-full border border-white/60 px-6 py-3 text-center text-sm font-semibold text-white transition hover:scale-[1.03] hover:bg-white/10">Hubungi Pengurus</a>
+          </div>
+          <blockquote class="mt-9 border-l-2 border-[var(--gold)] pl-4 text-left text-sm italic text-emerald-100/95 sm:text-base">
+            "Dan sesungguhnya masjid-masjid itu adalah milik Allah."
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="jadwal" class="reveal mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <h2 class="section-title font-heading text-3xl font-bold text-[var(--dark-green)] sm:text-4xl">Jadwal Sholat</h2>
+        <p class="mt-5 text-[var(--muted-text)]">Kota Banjar, Jawa Barat</p>
+      </div>
+
+      <div class="rounded-3xl border border-emerald-100 bg-white p-6 shadow-soft sm:p-8">
+        <div class="grid gap-5 rounded-2xl bg-[var(--soft-green)] p-5 text-center sm:grid-cols-3">
+          <div>
+            <p class="text-xs uppercase tracking-[0.16em] text-emerald-700">Tanggal Hari Ini</p>
+            <p id="todayDate" class="mt-2 font-heading text-lg text-[var(--dark-green)]">-</p>
+          </div>
+          <div>
+            <p class="text-xs uppercase tracking-[0.16em] text-emerald-700">Jam Saat Ini</p>
+            <p id="digitalClock" class="mt-2 font-heading text-2xl text-[var(--dark-green)]">00:00:00</p>
+          </div>
+          <div>
+            <p class="text-xs uppercase tracking-[0.16em] text-emerald-700">Sholat Berikutnya</p>
+            <p id="nextPrayerName" class="mt-2 font-heading text-lg text-[var(--dark-green)]">-</p>
+            <p id="countdown" class="mt-1 text-sm font-semibold text-amber-700">00:00:00</p>
+          </div>
+        </div>
+
+        <div id="prayerCards" class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5"></div>
+      </div>
+    </section>
+
+    <section id="sejarah" class="reveal mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="grid items-center gap-10 lg:grid-cols-2">
+        <div class="overflow-hidden rounded-3xl border border-emerald-100 shadow-soft">
+          <img src="images/masjid.webp" loading="lazy" alt="Suasana Masjid Baituttabi'in" class="h-full w-full object-cover" />
+        </div>
+        <div>
+          <h2 class="font-heading text-3xl font-bold text-[var(--dark-green)] sm:text-4xl">Sejarah Berdirinya Masjid</h2>
+          <p class="mt-5 leading-7 text-[var(--muted-text)]">
+            Masjid Baituttabi'in berdiri atas dasar semangat masyarakat dalam membangun tempat ibadah yang nyaman, terbuka, dan bermanfaat bagi umat.
+          </p>
+          <p class="mt-4 leading-7 text-[var(--muted-text)]">
+            Berawal dari kebutuhan masyarakat akan pusat kegiatan keagamaan, para tokoh dan warga setempat bergotong royong mewujudkan pembangunan masjid ini.
+          </p>
+          <p class="mt-4 leading-7 text-[var(--muted-text)]">
+            Seiring waktu, Masjid Baituttabi'in terus berkembang menjadi pusat ibadah, dakwah, pendidikan Al-Qur'an, serta kegiatan sosial masyarakat.
+          </p>
+
+          <div class="mt-8 rounded-2xl border border-[var(--soft-gold)] bg-white p-5">
+            <p class="mb-3 font-heading text-lg text-[var(--dark-green)]">Perjalanan Singkat</p>
+            <ol class="space-y-2 text-sm text-[var(--muted-text)]">
+              <li>1. Awal Gagasan</li>
+              <li>2. Gotong Royong Warga</li>
+              <li>3. Pembangunan Masjid</li>
+              <li>4. Pusat Kegiatan Umat</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pendiri" class="reveal mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-emerald-100 bg-white p-6 shadow-soft sm:p-10">
+        <div class="grid items-center gap-8 lg:grid-cols-[280px,1fr]">
+          <div class="mx-auto h-64 w-64 overflow-hidden rounded-2xl border-2 border-[var(--soft-gold)] bg-emerald-50">
+            <img src="images/masjid.webp" loading="lazy" alt="Placeholder foto pendiri Masjid Baituttabi'in" class="h-full w-full object-cover" />
+          </div>
+          <div>
+            <p class="inline-flex rounded-full bg-[var(--soft-green)] px-3 py-1 text-xs font-semibold uppercase tracking-[0.15em] text-emerald-800">Tokoh Pendiri Masjid</p>
+            <h2 class="mt-4 font-heading text-3xl font-bold text-[var(--dark-green)]">KH. Ahmad Baituttabi'in</h2>
+            <p class="mt-4 leading-7 text-[var(--muted-text)]">
+              Beliau merupakan salah satu tokoh masyarakat yang memiliki perhatian besar terhadap perkembangan agama Islam dan pembinaan umat. Dengan semangat dakwah, kepedulian sosial, dan kebersamaan warga, beliau menjadi bagian penting dalam proses berdirinya Masjid Baituttabi'in.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kegiatan" class="reveal mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <h2 class="section-title font-heading text-3xl font-bold text-[var(--dark-green)] sm:text-4xl">Kegiatan Masjid</h2>
+        <p class="mt-5 text-[var(--muted-text)]">Aktivitas pembinaan ibadah, ilmu, dan kepedulian sosial jamaah.</p>
+      </div>
+      <div id="activitiesGrid" class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4"></div>
+    </section>
+
+    <section id="kontak" class="reveal mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-[0.95fr,1.05fr]">
+        <div class="rounded-3xl border border-emerald-100 bg-white p-6 shadow-soft sm:p-8">
+          <h2 class="font-heading text-3xl font-bold text-[var(--dark-green)]">Kontak & Alamat</h2>
+          <p class="mt-5 text-sm uppercase tracking-[0.15em] text-emerald-700">Alamat Lengkap</p>
+          <p class="mt-2 leading-7 text-[var(--muted-text)]">Jalan Munawi Selatan, Sukarahayu RT 02/ RW 07 Desa Waringinsari Kec Langensari Kota Banjar Jawa Barat 46342</p>
+
+          <p class="mt-6 text-sm uppercase tracking-[0.15em] text-emerald-700">WhatsApp</p>
+          <p class="mt-2 text-[var(--muted-text)]">08xx-xxxx-xxxx (placeholder)</p>
+
+          <p class="mt-6 text-sm uppercase tracking-[0.15em] text-emerald-700">Email</p>
+          <p class="mt-2 text-[var(--muted-text)]">info@baituttabiin.or.id</p>
+
+          <div class="mt-8 grid gap-3 sm:grid-cols-2">
+            <a href="https://wa.me/6280000000000" target="_blank" rel="noopener noreferrer" class="rounded-full bg-[var(--primary-green)] px-5 py-3 text-center text-sm font-semibold text-white transition hover:scale-[1.03] hover:bg-[var(--dark-green)]">Hubungi via WhatsApp</a>
+            <a href="https://maps.google.com/?q=Masjid+Baituttabiin" target="_blank" rel="noopener noreferrer" class="rounded-full border border-[var(--primary-green)] px-5 py-3 text-center text-sm font-semibold text-[var(--primary-green)] transition hover:scale-[1.03] hover:bg-emerald-50">Buka di Google Maps</a>
+          </div>
+        </div>
+
+        <div class="overflow-hidden rounded-3xl border border-emerald-100 bg-white p-2 shadow-soft">
+          <iframe title="Peta Lokasi Masjid Baituttabiin" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d989.2374830604987!2d108.64457606958557!3d-7.359509499540596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f7d49570107bd%3A0x27ffd6c3010ebbc7!2sMasjid%20Baituttabiin!5e0!3m2!1sid!2sid!4v1779028203325!5m2!1sid!2sid" width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-8 bg-[var(--dark-green)] text-emerald-50">
+    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div>
+        <h3 class="font-heading text-xl font-bold text-white">Masjid Baituttabi'in</h3>
+        <p class="mt-3 text-sm leading-6 text-emerald-100">Pusat ibadah, dakwah, pendidikan Al-Qur'an, dan penguatan kebersamaan umat di Kota Banjar.</p>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold text-white">Menu Cepat</h4>
+        <ul class="mt-3 space-y-2 text-sm text-emerald-100">
+          <li><a href="#beranda" class="hover:text-[var(--soft-gold)]">Beranda</a></li>
+          <li><a href="#jadwal" class="hover:text-[var(--soft-gold)]">Jadwal Sholat</a></li>
+          <li><a href="#sejarah" class="hover:text-[var(--soft-gold)]">Sejarah</a></li>
+          <li><a href="#kegiatan" class="hover:text-[var(--soft-gold)]">Kegiatan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold text-white">Kontak</h4>
+        <ul class="mt-3 space-y-2 text-sm text-emerald-100">
+          <li>WhatsApp: 08xx-xxxx-xxxx</li>
+          <li>Email: info@baituttabiin.or.id</li>
+          <li>Kota Banjar, Jawa Barat</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-semibold text-white">Alamat</h4>
+        <p class="mt-3 text-sm leading-6 text-emerald-100">Jalan Munawi Selatan, Sukarahayu RT 02/ RW 07 Desa Waringinsari Kec Langensari Kota Banjar Jawa Barat 46342</p>
+      </div>
+    </div>
+    <div class="border-t border-emerald-800/80">
+      <p class="px-4 py-4 text-center text-xs text-emerald-200 sm:px-6 lg:px-8">&copy; 2026 Masjid Baituttabi'in. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/6280000000000" target="_blank" rel="noopener noreferrer" aria-label="Hubungi pengurus melalui WhatsApp" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-emerald-600 px-4 py-3 text-sm font-semibold text-white shadow-lg transition hover:scale-105 hover:bg-emerald-700">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.8 11.8 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.9c0 2.1.55 4.16 1.6 5.98L0 24l6.31-1.66a11.87 11.87 0 0 0 5.74 1.47h.01c6.56 0 11.89-5.33 11.89-11.9 0-3.18-1.24-6.17-3.43-8.43Zm-8.46 18.3h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.5-5.27c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.12 1.03 6.98 2.89a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.45 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.48-.88-.78-1.47-1.74-1.65-2.04-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.87 1.2 3.07c.15.2 2.08 3.17 5.03 4.45.7.3 1.24.48 1.67.62.7.22 1.34.19 1.84.11.56-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+    </svg>
+    Hubungi Pengurus
+  </a>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const menuButton = document.getElementById('menuButton');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function updateNavbarState() {
+      if (window.scrollY > 50) {
+        navbar.classList.add('nav-solid');
+      } else {
+        navbar.classList.remove('nav-solid');
+      }
+    }
+
+    menuButton.addEventListener('click', () => {
+      const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuButton.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    window.addEventListener('scroll', updateNavbarState);
+    updateNavbarState();
+
+    const prayerTimes = {
+      subuh: '04:32',
+      dzuhur: '11:52',
+      ashar: '15:13',
+      maghrib: '17:48',
+      isya: '19:00'
+    };
+
+    async function fetchPrayerTimes() {
+      return prayerTimes;
+    }
+
+    const prayerLabels = {
+      subuh: 'Subuh',
+      dzuhur: 'Dzuhur',
+      ashar: 'Ashar',
+      maghrib: 'Maghrib',
+      isya: 'Isya'
+    };
+
+    function parsePrayerTimeToDate(timeString, baseDate) {
+      const [hours, minutes] = timeString.split(':').map(Number);
+      const date = new Date(baseDate);
+      date.setHours(hours, minutes, 0, 0);
+      return date;
+    }
+
+    function getNextPrayer(now, times) {
+      const entries = Object.entries(times).map(([key, value]) => ({
+        key,
+        date: parsePrayerTimeToDate(value, now)
+      }));
+
+      for (const entry of entries) {
+        if (entry.date > now) {
+          return entry;
+        }
+      }
+
+      const tomorrowFirst = parsePrayerTimeToDate(times.subuh, new Date(now.getTime() + 24 * 60 * 60 * 1000));
+      return { key: 'subuh', date: tomorrowFirst };
+    }
+
+    function formatCountdown(ms) {
+      const totalSeconds = Math.max(0, Math.floor(ms / 1000));
+      const hours = String(Math.floor(totalSeconds / 3600)).padStart(2, '0');
+      const minutes = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+      const seconds = String(totalSeconds % 60).padStart(2, '0');
+      return `${hours}:${minutes}:${seconds}`;
+    }
+
+    function renderPrayerCards(times, nextKey) {
+      const container = document.getElementById('prayerCards');
+      container.innerHTML = '';
+
+      Object.entries(times).forEach(([key, value]) => {
+        const isNext = key === nextKey;
+        const card = document.createElement('div');
+        card.className = [
+          'rounded-2xl border p-4 text-center transition duration-300',
+          isNext
+            ? 'border-[var(--gold)] bg-gradient-to-br from-[var(--soft-gold)] to-amber-50 shadow-md ring-1 ring-[var(--gold)]/60'
+            : 'border-emerald-100 bg-white hover:-translate-y-1 hover:shadow-md'
+        ].join(' ');
+
+        card.innerHTML = `
+          <p class="text-xs uppercase tracking-[0.15em] ${isNext ? 'text-amber-700' : 'text-emerald-700'}">${prayerLabels[key]}</p>
+          <p class="mt-2 font-heading text-2xl ${isNext ? 'text-amber-900' : 'text-[var(--dark-green)]'}">${value}</p>
+          <p class="mt-1 text-xs ${isNext ? 'text-amber-700' : 'text-gray-500'}">${isNext ? 'Waktu terdekat' : 'Jadwal hari ini'}</p>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function updateDateAndClock() {
+      const now = new Date();
+      const dateFormatter = new Intl.DateTimeFormat('id-ID', {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+      });
+
+      const digitalClock = document.getElementById('digitalClock');
+      const todayDate = document.getElementById('todayDate');
+
+      digitalClock.textContent = now.toLocaleTimeString('id-ID', { hour12: false });
+      todayDate.textContent = dateFormatter.format(now);
+    }
+
+    async function initPrayerSection() {
+      const times = await fetchPrayerTimes();
+      const nextPrayerNameEl = document.getElementById('nextPrayerName');
+      const countdownEl = document.getElementById('countdown');
+
+      function tick() {
+        updateDateAndClock();
+
+        const now = new Date();
+        const next = getNextPrayer(now, times);
+        const diff = next.date.getTime() - now.getTime();
+
+        nextPrayerNameEl.textContent = prayerLabels[next.key];
+        countdownEl.textContent = formatCountdown(diff);
+        renderPrayerCards(times, next.key);
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    const revealItems = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    revealItems.forEach((item) => observer.observe(item));
+
+    const activities = [
+      { title: 'Sholat Berjamaah', desc: 'Pelaksanaan sholat lima waktu berjamaah untuk mempererat ukhuwah antarjamaah.' },
+      { title: 'Pengajian Rutin', desc: 'Kajian rutin sebagai sarana menambah ilmu agama dan memperkuat keimanan.' },
+      { title: 'Kajian Islam', desc: 'Majelis ilmu tematik yang membahas fiqih, akhlak, dan kehidupan muslim.' },
+      { title: 'TPQ Anak-anak', desc: 'Pembelajaran membaca Al-Qur\'an serta dasar keislaman untuk anak-anak.' },
+      { title: 'PHBI', desc: 'Peringatan Hari Besar Islam untuk menguatkan semangat dakwah dan syiar.' },
+      { title: 'Santunan Anak Yatim', desc: 'Kegiatan sosial sebagai bentuk kepedulian terhadap anak yatim dan dhuafa.' },
+      { title: 'Kerja Bakti', desc: 'Gotong royong menjaga kebersihan dan kenyamanan lingkungan masjid.' },
+      { title: 'Remaja Masjid', desc: 'Wadah pembinaan generasi muda melalui program ibadah dan kreativitas islami.' }
+    ];
+
+    function renderActivities() {
+      const grid = document.getElementById('activitiesGrid');
+      activities.forEach((activity) => {
+        const card = document.createElement('article');
+        card.className = 'rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-soft';
+        card.innerHTML = `
+          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-[var(--soft-green)] text-[var(--primary-green)]">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m9-9H3" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-semibold text-[var(--dark-green)]">${activity.title}</h3>
+          <p class="mt-2 text-sm leading-6 text-[var(--muted-text)]">${activity.desc}</p>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    renderActivities();
+    initPrayerSection();
+  </script>
+</body>
+</html>
